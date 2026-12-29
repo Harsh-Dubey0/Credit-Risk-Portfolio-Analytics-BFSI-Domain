@@ -1,4 +1,4 @@
-# Cred Nova — Loan Portfolio & Credit Risk Analytics Dashboard
+# Loan Portfolio & Credit Risk Analytics Dashboard
 
 A Power BI dashboard built for a bank/NBFC Risk Management team to monitor loan portfolio health, identify delinquent and NPA-risk customers, and track Collections & Recovery performance — powered by a SQL Server backend and a Star Schema data model.
 
