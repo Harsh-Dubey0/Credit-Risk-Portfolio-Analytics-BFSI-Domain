@@ -4,7 +4,7 @@ A Power BI dashboard built for a bank/NBFC Risk Management team to monitor loan 
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Banks and NBFCs need to continuously monitor how well their loan book is performing — which customers are falling behind on payments, how much of the portfolio is turning into a Non-Performing Asset (NPA), and how effective the Collections and Recovery teams are at recovering that money.
 
@@ -12,7 +12,7 @@ Banks and NBFCs need to continuously monitor how well their loan book is perform
 
 ---
 
-## 🎯 Business Problem
+##  Business Problem
 
 | Question | Answered By |
 |---|---|
@@ -22,7 +22,7 @@ Banks and NBFCs need to continuously monitor how well their loan book is perform
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **SQL Server (T-SQL)** — Database design, synthetic data generation, SQL Views
 - **Power Query (M)** — Data cleaning and transformation
@@ -31,7 +31,7 @@ Banks and NBFCs need to continuously monitor how well their loan book is perform
 
 ---
 
-## 🗂️ Data Model (Star Schema)
+##  Data Model (Star Schema)
 
 The model follows a **Fact Constellation (Galaxy Schema)** — multiple Fact tables representing different business processes (loan disbursement, EMI payments, collections, recovery), sharing common Dimension tables.
 
@@ -50,7 +50,7 @@ The model follows a **Fact Constellation (Galaxy Schema)** — multiple Fact tab
 
 ---
 
-## 🔧 Data Preparation
+##  Data Preparation
 
 **SQL Server**
 - Designed a normalized schema with Primary Key / Foreign Key relationships
@@ -64,7 +64,7 @@ The model follows a **Fact Constellation (Galaxy Schema)** — multiple Fact tab
 
 ---
 
-## 📊 DAX Measures (Selected)
+##  DAX Measures (Selected)
 
 | Measure | Purpose |
 |---|---|
@@ -80,7 +80,7 @@ DAX patterns used: `CALCULATE`, `DIVIDE` (safe division), `SUMX` (row-level iter
 
 ---
 
-## 📄 Dashboard Pages
+##  Dashboard Pages
 
 ### 1. Overview
 High-level business scale — Total Loan Disbursed, Total Customers, NPA %, Collection Rate %, monthly disbursement trend, top cities by loan volume, and loan distribution by employment type.
@@ -99,7 +99,7 @@ Recovery performance view — Total EMI Collected, Total Recovered Amount, Recov
 
 ---
 
-## 💡 Key Design Decisions
+##  Key Design Decisions
 
 - **Scoped intentionally**: The broader source database includes fraud/transaction-related tables, but this dashboard uses only the tables relevant to loan and credit risk analysis — avoiding unnecessary complexity.
 - **Multiple Fact tables** were used deliberately (rather than a single Fact table) since loan disbursement, EMI payment, and collections are distinct business events/processes.
@@ -107,7 +107,7 @@ Recovery performance view — Total EMI Collected, Total Recovered Amount, Recov
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 ├── 01_Table_Creation/
@@ -127,7 +127,7 @@ Recovery performance view — Total EMI Collected, Total Recovered Amount, Recov
 
 ---
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 - Extend to the full Credit Card Risk & Fraud Analytics scope (Transactions, Merchants, Fraud Cases)
 - Add Row-Level Security (RLS) for regional risk managers
@@ -135,7 +135,7 @@ Recovery performance view — Total EMI Collected, Total Recovered Amount, Recov
 
 ---
 
-## 📥 How to Use
+##  How to Use
 
 1. Run the scripts in `01_Table_Creation/`, then `02_Data_Generation/`, then `03_Views/` (in that order) on a SQL Server instance to recreate the database.
 2. Open `Cred_nova.pbix` in Power BI Desktop and point the SQL Server connection to your local instance to refresh the data.
